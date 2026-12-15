@@ -2,7 +2,7 @@
 
 This ComfyUI node removes background colour from partly transparent edges after background removal. It keeps the cutout's transparency. Other tools call this despill, defringe or colour decontamination: it removes the light or dark halo that stays around hair and fur.
 
-> **Provided as is.** I made this node [for my own work](https://ibb.co/8D9Mvn0D). Tested it on only a few cases (hair, fur-like edges, garment edges). I do not promise support, fixes or maintenance. Pull requests are welcome, but I may not review them. See LICENSE for the formal "AS IS" terms.
+> **Provided as is.** I made this node [for my own work](https://i.ibb.co/PsdzRWNm/ihavenoideawhatimdoing.webp). Tested it on only a few cases (hair, fur-like edges, garment edges). I do not promise support, fixes or maintenance. Pull requests are welcome, but I may not review them. See LICENSE for the formal "AS IS" terms.
 
 ![Edge cleanup with Decontaminate Edge Colors after extracting the subject with RMBG-3.0](media/despill-rmbg3-demo.webp)
 
